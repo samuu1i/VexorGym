@@ -522,6 +522,7 @@ Algunas mejoras que podrían incorporarse posteriormente:
 
 <img width="324" height="721" alt="image" src="https://github.com/user-attachments/assets/f0f88b9b-a859-4353-a32c-fc7b0faf1374" />
 
+(Mejoras de UI/UX proximamente)
 ---
 
 ## 📄 Licencia
